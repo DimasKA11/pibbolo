@@ -1,12 +1,10 @@
-# Publishes the game on GitHub Pages each time the main branch is pushed.
+# Publishes the game on GitHub Pages. Start it by hand: Actions tab > Publish > Run workflow.
 # If a test, the type check or the build fails, nothing is published and the old version stays online.
 # It needs one setting on GitHub: Settings > Pages > Source > GitHub Actions.
 name: Publish
 
 on:
-  push:
-    branches: [main]
-  workflow_dispatch: # adds a "Run workflow" button on the Actions tab
+  workflow_dispatch: # the "Run workflow" button
 
 permissions:
   contents: read

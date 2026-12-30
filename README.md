@@ -2,7 +2,7 @@
 
 A virtual pet fox that lives in your browser. You name it, feed it, play with it, clean it and put it to bed. Time keeps passing while you are away.
 
-**Play it: <https://dimaska11.github.io/pibbolo/>**
+The game is finished, but it isn't online yet. To play, [run it on your computer](#run-it).
 
 ![Three screens of the game: a new egg, a happy young fox, and a grown fox asleep at night](screenshot.png)
 
@@ -26,7 +26,7 @@ Then open the address it prints, usually <http://localhost:5173>.
 | `npm run check` | Looks for type mistakes |
 | `npm run build` | Checks types, then builds the site into `dist/` |
 
-To try it on a phone, use the public link. The development address only works fully on the same computer: over a plain `http` address, browsers don't give the game the random ids it needs to hatch a pet.
+The development address only works fully on the same computer, not on a phone: over a plain `http` address, browsers don't give the game the random ids it needs to hatch a pet.
 
 ## How to play
 
@@ -142,9 +142,9 @@ That is also how the pet lives while the game is closed: when you come back, the
 
 ## How it is published
 
-Every push to the `main` branch on GitHub runs the tests and the type check, builds the site and publishes it on GitHub Pages. If anything fails, the old version stays online. You can follow it on the repository's **Actions** tab.
+Publishing starts by hand. On the repository's **Actions** tab, choose **Publish**, then **Run workflow**. It runs the tests and the type check, builds the site and puts it on GitHub Pages. If anything fails, nothing is published.
 
-In a new repository, first set **Settings → Pages → Source** to **GitHub Actions**.
+The first time, set **Settings → Pages → Source** to **GitHub Actions**.
 
 ## Look and accessibility
 
